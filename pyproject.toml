@@ -1,0 +1,21 @@
+[project]
+name = "lumen"
+version = "0.7.2"
+description = "Turns lecture videos into scrollable lessons where nothing gets missed"
+requires-python = ">=3.11"
+dependencies = [
+    "yt-dlp[default,curl-cffi]>=2025.1.1",
+    "opencv-python-headless>=4.9,<5",
+    "imagehash>=4.3",
+    "pillow>=10.0",
+    "numpy>=1.26",
+    "faster-whisper>=1.1",
+    "google-genai>=1.0",
+]
+
+[project.scripts]
+lumen = "lumen.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
